@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketingplan Q3 2026 | German Method</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#02af97', // Main Teal
+                            700: '#0f766e',
+                            900: '#02736e', // Dark Brand
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        h1, h2, h3, h4, h5, h6, .font-heading {
+            font-family: 'Outfit', sans-serif;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+            transform: translateY(-2px);
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #02af97 0%, #02736e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Timeline Styles */
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+            padding-bottom: 2rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.25rem;
+            width: 1rem;
+            height: 1rem;
+            border-radius: 50%;
+            background-color: #02af97;
+            border: 3px solid #ccfbf1;
+            z-index: 10;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 0.45rem;
+            top: 1rem;
+            bottom: 0;
+            width: 2px;
+            background-color: #e2e8f0;
+        }
+        .timeline-item:last-child::after {
+            display: none;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Top Navigation -->
+    <header class="glass-header sticky top-0 z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-brand-900 rounded-xl flex items-center justify-center text-white">
+                    <i data-lucide="bar-chart-2"></i>
+                </div>
+                <div>
+                    <h1 class="font-heading font-bold text-xl text-slate-800 leading-tight">Q3 Marketing Plan</h1>
+                    <p class="text-xs text-slate-500 font-medium">German Method • Status: Active</p>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-4">
+                <a href="#strategy" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Strategie</a>
+                <a href="#measures" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Maßnahmen</a>
+                <a href="#timeline" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Roadmap</a>
+                <a href="#kpi" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">KPIs</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-12">
+
+        <!-- Hero & Reality Check -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="col-span-2 card bg-gradient-to-br from-brand-900 to-brand-700 text-white border-none relative overflow-hidden">
+                <div class="absolute top-0 right-0 opacity-10">
+                    <i data-lucide="target" class="w-64 h-64 -mt-10 -mr-10"></i>
+                </div>
+                <div class="relative z-10">
+                    <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-xs font-semibold tracking-wider uppercase mb-4">Executive Summary</span>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">Fix the Funnel &<br>Find the Channel.</h2>
+                    <p class="text-brand-50 max-w-xl text-sm leading-relaxed mb-6">
+                        Die Strategie für Q3: Weg von "Wir müssen überall sein" hin zu "Wir finden EINEN Kanal, der profitabel konvertiert (LTV > CAC) und stopfen die Löcher in der App (Leaky Bucket)". Wir skalieren erst, wenn der Funnel bewiesen ist.
+                    </p>
+                    <div class="flex gap-4">
+                        <div class="bg-white/10 px-4 py-2 rounded-lg backdrop-blur-sm border border-white/20">
+                            <span class="block text-xs text-brand-100 mb-1">North Star Metric</span>
+                            <span class="font-bold flex items-center gap-2"><i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i> Daily Active Users (DAU)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Current Numbers (Reality Check) -->
+            <div class="card border-t-4 border-t-red-500">
+                <div class="flex items-center gap-2 mb-4">
+                    <i data-lucide="alert-circle" class="text-red-500"></i>
+                    <h3 class="font-heading font-bold text-lg">Reality Check (Heute)</h3>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-end border-b border-slate-100 pb-2">
+                        <div>
+                            <p class="text-xs text-slate-500">Total Users</p>
+                            <p class="font-bold text-xl">1.560</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-xs text-slate-500">Target Q3</p>
+                            <p class="font-bold text-brand-600">5.000</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-end border-b border-slate-100 pb-2">
+                        <div>
+                            <p class="text-xs text-slate-500">Paying Users (Gesamt)</p>
+                            <p class="font-bold text-xl">52 <span class="text-xs font-normal text-slate-400">(3.3% Conv.)</span></p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-xs text-slate-500">Target Q3</p>
+                            <p class="font-bold text-brand-600">300</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-200 mt-4">
+                        <p class="text-xs text-slate-600 font-medium">Breakdown:</p>
+                        <ul class="text-xs text-slate-500 mt-1 space-y-1">
+                            <li class="flex justify-between"><span>Pro Monthly:</span> <strong>24</strong></li>
+                            <li class="flex justify-between"><span>Pro 6 Months:</span> <strong>27</strong></li>
+                            <li class="flex justify-between"><span>Premium Monthly:</span> <strong>1</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: 4 Ps Marketing Mix -->
+        <section id="strategy">
+            <h2 class="text-2xl font-heading font-bold mb-6 flex items-center gap-2"><i data-lucide="layers" class="text-brand-600"></i> Marketing-Mix (4 Ps)</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="card bg-brand-50 border-brand-100">
+                    <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 mb-4">
+                        <i data-lucide="box"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Product</h3>
+                    <p class="text-sm text-slate-600">Freemium SaaS. Lektion 1-6 als Geschenk. Das Produkt MUSS in den ersten 15 Min. ein Erfolgserlebnis liefern (Activation).</p>
+                </div>
+                <div class="card">
+                    <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 mb-4">
+                        <i data-lucide="tag"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Price</h3>
+                    <p class="text-sm text-slate-600">Fokus auf <strong>MRR</strong> für schnelles Onboarding und <strong>ACV</strong> (6-Monate) für Liquidität. Premium-Upsell erst nach 30 Tagen In-App.</p>
+                </div>
+                <div class="card">
+                    <div class="w-10 h-10 rounded-full bg-purple-50 flex items-center justify-center text-purple-600 mb-4">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Place</h3>
+                    <p class="text-sm text-slate-600">App Store & Google Play. Akquise läuft primär über "Web-to-App" Funnel (Landingpage) und direkten Store-Traffic.</p>
+                </div>
+                <div class="card">
+                    <div class="w-10 h-10 rounded-full bg-amber-50 flex items-center justify-center text-amber-600 mb-4">
+                        <i data-lucide="megaphone"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Promotion</h3>
+                    <p class="text-sm text-slate-600">Performance Marketing (Sam Ads), Micro-Influencer ("Study-Grams") & E-Mail-Marketing zur Activation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Maßnahmen -->
+        <section id="measures">
+            <h2 class="text-2xl font-heading font-bold mb-6 flex items-center gap-2"><i data-lucide="zap" class="text-brand-600"></i> Action Plan (Maßnahmen)</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="card border-l-4 border-l-brand-600">
+                    <h3 class="font-bold text-lg mb-2">A. Data & Tracking (Die Basis)</h3>
+                    <p class="text-sm text-slate-500 mb-3">Bevor wir skalieren, muss das Fundament stehen.</p>
+                    <ul class="text-sm space-y-2 text-slate-700">
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-600 shrink-0"></i> Mixpanel Event-Tracking einbauen (Signup -> Lektion 1 -> Paywall).</li>
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-600 shrink-0"></i> Churn-Punkte identifizieren.</li>
+                    </ul>
+                </div>
+
+                <div class="card border-l-4 border-l-blue-500">
+                    <h3 class="font-bold text-lg mb-2">B. Performance Marketing</h3>
+                    <p class="text-sm text-slate-500 mb-3">Skalierung über bezahlte Reichweite.</p>
+                    <ul class="text-sm space-y-2 text-slate-700">
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0"></i> Meta & TikTok Ads mit den "Marcel-Skripten" (9:16 Format).</li>
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0"></i> Fokus: Den exakten CAC (Cost of Customer Acquisition) ermitteln.</li>
+                    </ul>
+                </div>
+
+                <div class="card border-l-4 border-l-purple-500">
+                    <h3 class="font-bold text-lg mb-2">C. E-Mail Lifecycle Strategie</h3>
+                    <p class="text-sm text-slate-500 mb-3">Wir bekämpfen den "Leaky Bucket" gezielt.</p>
+                    <ul class="text-sm space-y-2 text-slate-700">
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0"></i> <strong>Win-Back (Inaktivität):</strong> Mails nach 7/14 Tagen ohne App-Öffnung ("Wo hängst du fest? Lektion 3 wartet!").</li>
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0"></i> <strong>Nurturing & Upsell:</strong> Value-Content von Marcel wöchentlich & Promo-Push nach Lektion 6.</li>
+                    </ul>
+                </div>
+
+                <div class="card border-l-4 border-l-amber-500">
+                    <h3 class="font-bold text-lg mb-2">D. Micro-Influencer & UGC</h3>
+                    <p class="text-sm text-slate-500 mb-3">Authentischer Social Proof statt teurer Mega-Stars.</p>
+                    <ul class="text-sm space-y-2 text-slate-700">
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 shrink-0"></i> Start der "14-Tage-Challenge" mit 5-10 Micro-Influencern.</li>
+                        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-amber-500 shrink-0"></i> Die besten Videos als UGC-Ads für Meta zweitverwerten.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Roadmap & Responsibilities -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8" id="timeline">
+            
+            <!-- Timeline -->
+            <section class="card">
+                <h2 class="text-xl font-heading font-bold mb-6">Zeitplan (Roadmap Q3)</h2>
+                <div class="pl-2">
+                    <div class="timeline-item">
+                        <span class="inline-block px-2 py-1 bg-slate-100 text-xs font-bold rounded mb-2">Woche 1-2</span>
+                        <h4 class="font-bold text-slate-800">Tracking & E-Mail Lifecycle</h4>
+                        <p class="text-sm text-slate-500 mt-1">Mixpanel Events final prüfen. E-Mail Win-Back- und Nurturing-Sequenzen konzipieren und im CRM live schalten.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="inline-block px-2 py-1 bg-blue-50 text-blue-700 text-xs font-bold rounded mb-2">Woche 3-4</span>
+                        <h4 class="font-bold text-slate-800">Ad Production & Kampagnenstart</h4>
+                        <p class="text-sm text-slate-500 mt-1">Marcel's Performance Ads produzieren. Meta Ads Kampagne aufsetzen (Start mit 50-100€ Testbudget).</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="inline-block px-2 py-1 bg-purple-50 text-purple-700 text-xs font-bold rounded mb-2">Woche 5-6</span>
+                        <h4 class="font-bold text-slate-800">Funnel Analyse (Data Review)</h4>
+                        <p class="text-sm text-slate-500 mt-1">CAC & CPL auswerten. Activation Rate prüfen. Schlechte Ads killen, Gewinner skalieren.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="inline-block px-2 py-1 bg-amber-50 text-amber-700 text-xs font-bold rounded mb-2">Woche 7-9</span>
+                        <h4 class="font-bold text-slate-800">Micro-Influencer & UGC</h4>
+                        <p class="text-sm text-slate-500 mt-1">Start der 14-Tage-Challenge mit Nischen-Creatorn. UGC generieren.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="inline-block px-2 py-1 bg-brand-50 text-brand-700 text-xs font-bold rounded mb-2">Woche 10-12</span>
+                        <h4 class="font-bold text-slate-800">Skalierung & MRR Fokus</h4>
+                        <p class="text-sm text-slate-500 mt-1">Budget-Shift in Gewinner-Kanäle. Retargeting für In-App Drop-Offs starten.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Responsibilities & Budget -->
+            <div class="space-y-6">
+                <section class="card">
+                    <h2 class="text-xl font-heading font-bold mb-4">Verantwortlichkeiten</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600">SA</div>
+                            <div>
+                                <p class="font-bold text-sm">Sabri (Marketing)</p>
+                                <p class="text-xs text-slate-500">Kampagnenplanung, Ad-Konzepte, Lifecycle-Mails, Content.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600">HÜ</div>
+                            <div>
+                                <p class="font-bold text-sm">Hüseyin (IT/Dev)</p>
+                                <p class="text-xs text-slate-500">Mixpanel-Integration, Tracking-Pixel, Paywall-Opt.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600">EM</div>
+                            <div>
+                                <p class="font-bold text-sm">Emrullah (Vertrieb)</p>
+                                <p class="text-xs text-slate-500">Micro-Influencer Outreach, WhatsApp Follow-ups.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600">EI</div>
+                            <div>
+                                <p class="font-bold text-sm">Emre (Integrator)</p>
+                                <p class="text-xs text-slate-500">KPI-Meetings leiten, Blocker aus dem Weg räumen.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="card bg-slate-800 text-white border-none">
+                    <h2 class="text-xl font-heading font-bold mb-4">Budget Q3 (Validation Phase)</h2>
+                    <div class="mb-2 flex justify-between text-sm">
+                        <span class="text-slate-400">Total Budget (Est.)</span>
+                        <span class="font-bold">12.000€ - 15.000€</span>
+                    </div>
+                    <div class="space-y-3 mt-6">
+                        <div>
+                            <div class="flex justify-between text-xs mb-1">
+                                <span>Paid Ads (Meta/TikTok)</span>
+                                <span>8.000€</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-2">
+                                <div class="bg-brand-500 h-2 rounded-full" style="width: 55%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs mb-1">
+                                <span>Content & UGC</span>
+                                <span>2.000€</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-2">
+                                <div class="bg-blue-400 h-2 rounded-full" style="width: 15%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs mb-1">
+                                <span>Micro-Influencer</span>
+                                <span>2.000€</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-2">
+                                <div class="bg-purple-400 h-2 rounded-full" style="width: 15%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs mb-1">
+                                <span>Tech Stack (Analytics/CRM)</span>
+                                <span>1.000€</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-2">
+                                <div class="bg-amber-400 h-2 rounded-full" style="width: 8%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Section: KPIs & Dashboard -->
+        <section id="kpi">
+            <h2 class="text-2xl font-heading font-bold mb-6 flex items-center gap-2"><i data-lucide="layout-dashboard" class="text-brand-600"></i> SaaS KPI Dashboard</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="card bg-white border border-slate-200">
+                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Acquisition</p>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">CAC & CPI</h3>
+                    <p class="text-sm text-slate-600"><strong>CAC:</strong> Marketing Spend / Neue zahlende Nutzer.<br><em>Muss < LTV/3 sein.</em></p>
+                    <p class="text-sm text-slate-600 mt-2"><strong>CPI:</strong> Cost per App Install.</p>
+                </div>
+                <div class="card bg-brand-50 border border-brand-100">
+                    <p class="text-xs font-bold text-brand-600 uppercase tracking-wider mb-1">Activation (Priority)</p>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">Completion Rate</h3>
+                    <p class="text-sm text-slate-600">% der Downloads, die Lektion 1 erfolgreich beenden.</p>
+                    <div class="mt-3 flex items-center gap-2 text-xs font-bold text-brand-700">
+                        <i data-lucide="target" class="w-4 h-4"></i> Target Q3: 40%
+                    </div>
+                </div>
+                <div class="card bg-white border border-slate-200">
+                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Retention</p>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">MRR & Churn</h3>
+                    <p class="text-sm text-slate-600"><strong>New MRR:</strong> Neu gewonnener Monatsumsatz.</p>
+                    <p class="text-sm text-slate-600 mt-2"><strong>Churn Rate:</strong> % der Kunden, die kündigen. <em>(Alarm bei > 10%)</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Action Item -->
+        <section class="mt-8 mb-12">
+            <div class="bg-gradient-to-r from-amber-100 to-amber-50 border border-amber-200 rounded-2xl p-6 flex flex-col md:flex-row items-center gap-6">
+                <div class="w-16 h-16 rounded-full bg-amber-500 flex shrink-0 items-center justify-center text-white shadow-lg shadow-amber-500/30">
+                    <i data-lucide="rocket" class="w-8 h-8"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-heading font-bold text-amber-900 mb-3">Die nächsten Schritte (Prio 1):</h3>
+                    <ul class="text-amber-800 text-sm space-y-2">
+                        <li><strong>1. Tracking Audit:</strong> Mit IT prüfen, ob Mixpanel (Wer beendet Lektion 1?) saubere Echtzeit-Daten liefert.</li>
+                        <li><strong>2. Lifecycle Setup:</strong> Die neuen Win-Back- (Inaktivität) und Nurturing-E-Mails texten und in der Marketing-Automation aktivieren.</li>
+                        <li><strong>3. Ad Production:</strong> Dreh- und Schnittplan für die neuen Marcel-Performance-Ads (UGC & Story-Style) erstellen.</li>
+                        <li><strong>4. Dashboarding:</strong> KPI-Übersicht (CAC, Activation Rate, Churn) für das nächste wöchentliche Meeting vorbereiten.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
